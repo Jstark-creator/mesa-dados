@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T14:54:46+00:00",
+ "gerado_em": "2026-11-29T16:53:46+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,18 +267,18 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-11-29",
-   "preco": 59900.1602,
-   "var_dia_pct": 0.98,
-   "max_dia": 59944.293,
+   "preco": 60066.1211,
+   "var_dia_pct": 1.26,
+   "max_dia": 60018.582,
    "min_dia": 58273.0977
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-11-29",
-   "preco": 1657.96,
-   "var_dia_pct": 0.73,
-   "max_dia": 1659.5714,
+   "preco": 1664.76,
+   "var_dia_pct": 1.14,
+   "max_dia": 1663.1178,
    "min_dia": 1604.2863
   },
   {
