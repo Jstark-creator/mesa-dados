@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T11:16:57+00:00",
+ "gerado_em": "2026-11-30T13:07:59+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,17 +267,17 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-11-30",
-   "preco": 59663.0703,
-   "var_dia_pct": -0.49,
+   "preco": 59515.6797,
+   "var_dia_pct": -0.74,
    "max_dia": 60465.0508,
-   "min_dia": 59199.9883
+   "min_dia": 59129.6367
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-11-30",
-   "preco": 1663.54,
-   "var_dia_pct": 0.54,
+   "preco": 1655.64,
+   "var_dia_pct": 0.06,
    "max_dia": 1685.6241,
    "min_dia": 1642.2656
   },
@@ -307,15 +307,6 @@
    "var_dia_pct": 5.92,
    "max_dia": 3.26,
    "min_dia": 3.105
-  },
-  {
-   "ticker": "AGNC",
-   "mercado": "eua",
-   "data": "2026-11-27",
-   "preco": 8.36,
-   "var_dia_pct": 0.6,
-   "max_dia": 8.41,
-   "min_dia": 8.3
   },
   {
    "ticker": "AKAM",
@@ -933,8 +924,8 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 104.295,
-   "var_dia_pct": 0.27,
+   "preco": 104.316,
+   "var_dia_pct": 0.29,
    "max_dia": 104.349,
    "min_dia": 103.988
   },
@@ -969,17 +960,17 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 3691.1001,
-   "var_dia_pct": 1.41,
+   "preco": 3676.5,
+   "var_dia_pct": 1.01,
    "max_dia": 3731.3,
-   "min_dia": 3673.7
+   "min_dia": 3666.3999
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 83.91,
-   "var_dia_pct": 1.0,
+   "preco": 83.81,
+   "var_dia_pct": 0.88,
    "max_dia": 84.54,
    "min_dia": 82.71
   },
@@ -1014,18 +1005,18 @@
    "ticker": "USD/BRL",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 5.5582,
-   "var_dia_pct": -1.63,
-   "max_dia": 5.5582,
-   "min_dia": 5.5582
+   "preco": 5.5565,
+   "var_dia_pct": -1.66,
+   "max_dia": 5.5889,
+   "min_dia": 5.5183
   },
   {
    "ticker": "VIX",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 23.43,
-   "var_dia_pct": -1.6,
-   "max_dia": 23.68,
+   "preco": 23.49,
+   "var_dia_pct": -1.34,
+   "max_dia": 24.05,
    "min_dia": 23.21
   }
  ]
