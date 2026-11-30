@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-11-27T23:06:49+00:00",
+ "gerado_em": "2026-11-30T23:23:13+00:00",
  "ativos_ok": 102,
  "ativos_total": 103,
  "falhas": [
-  "AAPL"
+  "AMZN"
  ],
- "sinais": 0
+ "sinais": 1
 }

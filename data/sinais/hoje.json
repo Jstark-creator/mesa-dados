@@ -1,6 +1,49 @@
 {
- "gerado_em": "2026-11-27T23:06:49+00:00",
+ "gerado_em": "2026-11-30T23:23:13+00:00",
  "playbook": "M3 v2.1",
  "obs": "armado = padrão de 3 candles fechou, entrada no rompimento da abertura de c1 no próximo pregão; acionado = rompimento já ocorreu no último candle; preliminar = true quando o último candle ainda não fechou (sinal pode mudar até o fechamento)",
- "sinais": []
+ "sinais": [
+  {
+   "ticker": "TIMS3",
+   "versao": "M3 v2.1",
+   "direcao": "compra",
+   "estado": "acionado",
+   "data": "2026-11-30",
+   "data_c1": "2026-11-26",
+   "entrada": 22.61,
+   "stop": 21.4885,
+   "alvo": 25.34,
+   "alvo_provisorio": true,
+   "fechamento": 22.61,
+   "ifr14": 64.63,
+   "atr14": 0.783,
+   "mm200": 22.0623,
+   "volume_rel": 1.62,
+   "hv20": 0.3493,
+   "hv_pct": 0.77,
+   "risco_pct": 4.96,
+   "retorno_pct": 12.07,
+   "rr_ativo": 2.43,
+   "mercado": "br",
+   "tier": "tier2",
+   "preliminar": false,
+   "iv_percentil": 0.77,
+   "iv_fonte": "aproximação pela volatilidade realizada",
+   "veiculo": "trava_put_credito",
+   "opcao": {
+    "vencimento_dias": 35,
+    "vol_usada": 0.384,
+    "obs": "teórico: confirmar strikes, prêmios e liquidez na Genial",
+    "estrutura": "Trava de alta com put (crédito)",
+    "vende_put": 21.5,
+    "compra_put": 20.5,
+    "credito_teorico": 0.26,
+    "rr": 0.345,
+    "pop": 0.71,
+    "aprovada_regras": true,
+    "qtd_cheio": 2600,
+    "qtd_meio": 1300
+   }
+  }
+ ]
 }
