@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T22:53:04+00:00",
+ "gerado_em": "2026-11-30T01:20:54+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -266,20 +266,20 @@
   {
    "ticker": "BTC",
    "mercado": "cripto",
-   "data": "2026-11-29",
-   "preco": 59203.1289,
-   "var_dia_pct": -0.2,
-   "max_dia": 60699.0312,
-   "min_dia": 58273.0977
+   "data": "2026-11-30",
+   "preco": 60296.4102,
+   "var_dia_pct": 1.64,
+   "max_dia": 60275.457,
+   "min_dia": 59839.4883
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
-   "data": "2026-11-29",
-   "preco": 1632.14,
-   "var_dia_pct": -0.84,
-   "max_dia": 1672.2045,
-   "min_dia": 1604.2863
+   "data": "2026-11-30",
+   "preco": 1664.13,
+   "var_dia_pct": 1.1,
+   "max_dia": 1664.2075,
+   "min_dia": 1652.8872
   },
   {
    "ticker": "AAOI",
@@ -379,6 +379,15 @@
    "var_dia_pct": 6.92,
    "max_dia": 1.75,
    "min_dia": 1.62
+  },
+  {
+   "ticker": "BSX",
+   "mercado": "eua",
+   "data": "2026-11-27",
+   "preco": 45.25,
+   "var_dia_pct": 0.29,
+   "max_dia": 45.58,
+   "min_dia": 44.71
   },
   {
    "ticker": "BX",
@@ -924,10 +933,10 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-11-29",
-   "preco": 104.035,
-   "var_dia_pct": 0.02,
-   "max_dia": 104.062,
-   "min_dia": 103.639
+   "preco": 104.19,
+   "var_dia_pct": 0.17,
+   "max_dia": 104.19,
+   "min_dia": 103.988
   },
   {
    "ticker": "Dow Jones",
@@ -959,20 +968,20 @@
   {
    "ticker": "Ouro",
    "mercado": "mercado",
-   "data": "2026-11-27",
-   "preco": 3668.5,
-   "var_dia_pct": 3.75,
-   "max_dia": 3712.8,
-   "min_dia": 3578.8
+   "data": "2026-11-29",
+   "preco": 3701.3,
+   "var_dia_pct": 1.7,
+   "max_dia": 3731.3,
+   "min_dia": 3675.7
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
-   "data": "2026-11-27",
-   "preco": 83.08,
-   "var_dia_pct": -0.72,
-   "max_dia": 86.6,
-   "min_dia": 82.57
+   "data": "2026-11-29",
+   "preco": 82.85,
+   "var_dia_pct": -0.28,
+   "max_dia": 83.47,
+   "min_dia": 82.72
   },
   {
    "ticker": "Russell 2000",
