@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T09:35:12+00:00",
+ "gerado_em": "2026-11-30T11:16:57+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,17 +267,17 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-11-30",
-   "preco": 59257.6094,
-   "var_dia_pct": -1.17,
+   "preco": 59663.0703,
+   "var_dia_pct": -0.49,
    "max_dia": 60465.0508,
-   "min_dia": 59235.6367
+   "min_dia": 59199.9883
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-11-30",
-   "preco": 1652.2,
-   "var_dia_pct": -0.15,
+   "preco": 1663.54,
+   "var_dia_pct": 0.54,
    "max_dia": 1685.6241,
    "min_dia": 1642.2656
   },
@@ -933,9 +933,9 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 104.172,
-   "var_dia_pct": 0.16,
-   "max_dia": 104.256,
+   "preco": 104.295,
+   "var_dia_pct": 0.27,
+   "max_dia": 104.349,
    "min_dia": 103.988
   },
   {
@@ -969,8 +969,8 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 3682.5,
-   "var_dia_pct": 1.18,
+   "preco": 3691.1001,
+   "var_dia_pct": 1.41,
    "max_dia": 3731.3,
    "min_dia": 3673.7
   },
@@ -978,8 +978,8 @@
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 83.97,
-   "var_dia_pct": 1.07,
+   "preco": 83.91,
+   "var_dia_pct": 1.0,
    "max_dia": 84.54,
    "min_dia": 82.71
   },
@@ -1023,9 +1023,9 @@
    "ticker": "VIX",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 23.5,
-   "var_dia_pct": -1.3,
-   "max_dia": 23.64,
+   "preco": 23.43,
+   "var_dia_pct": -1.6,
+   "max_dia": 23.68,
    "min_dia": 23.21
   }
  ]
