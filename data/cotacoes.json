@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T21:53:24+00:00",
+ "gerado_em": "2026-11-30T23:17:12+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,8 +267,8 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-11-30",
-   "preco": 58839.2891,
-   "var_dia_pct": -1.87,
+   "preco": 59612.9883,
+   "var_dia_pct": -0.58,
    "max_dia": 60465.0508,
    "min_dia": 57814.5938
   },
@@ -276,8 +276,8 @@
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-11-30",
-   "preco": 1642.91,
-   "var_dia_pct": -0.71,
+   "preco": 1669.1801,
+   "var_dia_pct": 0.88,
    "max_dia": 1685.6241,
    "min_dia": 1618.3051
   },
@@ -903,15 +903,6 @@
    "min_dia": 67.47
   },
   {
-   "ticker": "XOP",
-   "mercado": "eua",
-   "data": "2026-11-30",
-   "preco": 171.99,
-   "var_dia_pct": 1.24,
-   "max_dia": 172.71,
-   "min_dia": 171.3
-  },
-  {
    "ticker": "XYZ",
    "mercado": "eua",
    "data": "2026-11-30",
@@ -933,8 +924,8 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 104.437,
-   "var_dia_pct": 0.41,
+   "preco": 104.423,
+   "var_dia_pct": 0.4,
    "max_dia": 104.594,
    "min_dia": 103.988
   },
@@ -969,19 +960,19 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 3653.0,
-   "var_dia_pct": 0.37,
-   "max_dia": 3731.3,
-   "min_dia": 3634.6001
+   "preco": 3659.2,
+   "var_dia_pct": 0.54,
+   "max_dia": 3659.2,
+   "min_dia": 3650.2
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 82.6,
-   "var_dia_pct": -0.58,
-   "max_dia": 84.85,
-   "min_dia": 82.28
+   "preco": 82.41,
+   "var_dia_pct": -0.81,
+   "max_dia": 82.66,
+   "min_dia": 82.4
   },
   {
    "ticker": "Russell 2000",
@@ -1014,10 +1005,10 @@
    "ticker": "USD/BRL",
    "mercado": "mercado",
    "data": "2026-11-30",
-   "preco": 5.5723,
-   "var_dia_pct": -1.38,
-   "max_dia": 5.5908,
-   "min_dia": 5.4999
+   "preco": 5.5685,
+   "var_dia_pct": -1.45,
+   "max_dia": 5.5685,
+   "min_dia": 5.5685
   },
   {
    "ticker": "VIX",
