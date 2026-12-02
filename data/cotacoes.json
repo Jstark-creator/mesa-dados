@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T22:00:55+00:00",
+ "gerado_em": "2026-12-02T22:51:13+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,19 +267,19 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-02",
-   "preco": 59104.2109,
-   "var_dia_pct": -0.87,
+   "preco": 59205.1289,
+   "var_dia_pct": -0.7,
    "max_dia": 60433.8828,
-   "min_dia": 59086.6641
+   "min_dia": 59057.3164
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-02",
-   "preco": 1656.5699,
-   "var_dia_pct": -0.31,
+   "preco": 1658.17,
+   "var_dia_pct": -0.21,
    "max_dia": 1688.8596,
-   "min_dia": 1655.9155
+   "min_dia": 1653.6888
   },
   {
    "ticker": "AAOI",
@@ -738,7 +738,7 @@
    "preco": 2.52,
    "var_dia_pct": -5.97,
    "max_dia": 2.61,
-   "min_dia": 2.51
+   "min_dia": 2.511
   },
   {
    "ticker": "NKE",
@@ -854,7 +854,7 @@
    "data": "2026-12-02",
    "preco": 424.59,
    "var_dia_pct": 0.03,
-   "max_dia": 427.855,
+   "max_dia": 427.86,
    "min_dia": 415.48
   },
   {
@@ -933,8 +933,8 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-12-02",
-   "preco": 104.843,
-   "var_dia_pct": 0.12,
+   "preco": 104.823,
+   "var_dia_pct": 0.1,
    "max_dia": 104.904,
    "min_dia": 104.598
   },
@@ -969,17 +969,17 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-12-02",
-   "preco": 3687.8999,
-   "var_dia_pct": 1.66,
-   "max_dia": 3705.8999,
+   "preco": 3686.1001,
+   "var_dia_pct": 1.61,
+   "max_dia": 3705.5,
    "min_dia": 3594.8
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-12-02",
-   "preco": 87.5,
-   "var_dia_pct": 1.26,
+   "preco": 87.44,
+   "var_dia_pct": 1.19,
    "max_dia": 88.08,
    "min_dia": 86.03
   },
@@ -1014,8 +1014,8 @@
    "ticker": "USD/BRL",
    "mercado": "mercado",
    "data": "2026-12-02",
-   "preco": 5.5886,
-   "var_dia_pct": 0.38,
+   "preco": 5.5895,
+   "var_dia_pct": 0.4,
    "max_dia": 5.6102,
    "min_dia": 5.5638
   },
