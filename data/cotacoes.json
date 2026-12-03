@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T21:58:13+00:00",
+ "gerado_em": "2026-12-03T22:45:36+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -90,7 +90,7 @@
    "preco": 20.51,
    "var_dia_pct": -1.96,
    "max_dia": 21.46,
-   "min_dia": 20.34
+   "min_dia": 20.33
   },
   {
    "ticker": "EMBJ3",
@@ -144,7 +144,7 @@
    "preco": 10.17,
    "var_dia_pct": -0.78,
    "max_dia": 10.45,
-   "min_dia": 10.0
+   "min_dia": 10.01
   },
   {
    "ticker": "MGLU3",
@@ -267,8 +267,8 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-03",
-   "preco": 53639.5508,
-   "var_dia_pct": -8.88,
+   "preco": 53873.7305,
+   "var_dia_pct": -8.48,
    "max_dia": 59537.6133,
    "min_dia": 50902.6641
   },
@@ -276,8 +276,8 @@
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-03",
-   "preco": 1633.9399,
-   "var_dia_pct": -0.67,
+   "preco": 1640.6801,
+   "var_dia_pct": -0.26,
    "max_dia": 1667.4685,
    "min_dia": 1487.3854
   },
@@ -309,12 +309,21 @@
    "min_dia": 3.47
   },
   {
+   "ticker": "AGNC",
+   "mercado": "eua",
+   "data": "2026-12-03",
+   "preco": 7.935,
+   "var_dia_pct": 0.95,
+   "max_dia": 7.945,
+   "min_dia": 7.685
+  },
+  {
    "ticker": "AKAM",
    "mercado": "eua",
    "data": "2026-12-03",
    "preco": 101.44,
    "var_dia_pct": 6.81,
-   "max_dia": 104.25,
+   "max_dia": 104.24,
    "min_dia": 97.07
   },
   {
@@ -323,7 +332,7 @@
    "data": "2026-12-03",
    "preco": 490.43,
    "var_dia_pct": 7.14,
-   "max_dia": 492.68,
+   "max_dia": 492.69,
    "min_dia": 465.025
   },
   {
@@ -468,7 +477,7 @@
    "preco": 71.04,
    "var_dia_pct": -2.22,
    "max_dia": 72.0899,
-   "min_dia": 70.24
+   "min_dia": 70.23
   },
   {
    "ticker": "DAL",
@@ -924,8 +933,8 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-12-03",
-   "preco": 105.056,
-   "var_dia_pct": 0.21,
+   "preco": 105.05,
+   "var_dia_pct": 0.2,
    "max_dia": 105.101,
    "min_dia": 104.824
   },
@@ -960,9 +969,9 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-12-03",
-   "preco": 3757.7,
-   "var_dia_pct": 2.13,
-   "max_dia": 3803.5,
+   "preco": 3758.8,
+   "var_dia_pct": 2.16,
+   "max_dia": 3803.3999,
    "min_dia": 3662.8999
   },
   {
@@ -1005,8 +1014,8 @@
    "ticker": "USD/BRL",
    "mercado": "mercado",
    "data": "2026-12-03",
-   "preco": 5.6601,
-   "var_dia_pct": 1.24,
+   "preco": 5.647,
+   "var_dia_pct": 1.01,
    "max_dia": 5.6858,
    "min_dia": 5.5675
   },
