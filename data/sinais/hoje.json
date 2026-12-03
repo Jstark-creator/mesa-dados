@@ -1,49 +1,6 @@
 {
- "gerado_em": "2026-12-01T23:55:03+00:00",
+ "gerado_em": "2026-12-03T00:04:24+00:00",
  "playbook": "M3 v2.1",
  "obs": "armado = padrão de 3 candles fechou, entrada no rompimento da abertura de c1 no próximo pregão; acionado = rompimento já ocorreu no último candle; preliminar = true quando o último candle ainda não fechou (sinal pode mudar até o fechamento)",
- "sinais": [
-  {
-   "ticker": "IRBR3",
-   "versao": "M3 v2.1",
-   "direcao": "compra",
-   "estado": "acionado",
-   "data": "2026-12-01",
-   "data_c1": "2026-11-27",
-   "entrada": 66.35,
-   "stop": 63.2693,
-   "alvo": 71.91,
-   "alvo_provisorio": true,
-   "fechamento": 66.35,
-   "ifr14": 63.89,
-   "atr14": 2.6414,
-   "mm200": 56.4589,
-   "volume_rel": 1.02,
-   "hv20": 0.3706,
-   "hv_pct": 0.627,
-   "risco_pct": 4.64,
-   "retorno_pct": 8.38,
-   "rr_ativo": 1.8,
-   "mercado": "br",
-   "tier": "tier3",
-   "preliminar": false,
-   "iv_percentil": 0.627,
-   "iv_fonte": "aproximação pela volatilidade realizada",
-   "veiculo": "trava_put_credito",
-   "opcao": {
-    "vencimento_dias": 35,
-    "vol_usada": 0.408,
-    "obs": "teórico: confirmar strikes, prêmios e liquidez na Genial",
-    "estrutura": "Trava de alta com put (crédito)",
-    "vende_put": 63.0,
-    "compra_put": 59.0,
-    "credito_teorico": 0.98,
-    "rr": 0.326,
-    "pop": 0.711,
-    "aprovada_regras": true,
-    "qtd_cheio": 600,
-    "qtd_meio": 300
-   }
-  }
- ]
+ "sinais": []
 }
