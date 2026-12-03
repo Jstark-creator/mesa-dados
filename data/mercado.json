@@ -1,82 +1,82 @@
 {
- "gerado_em": "2026-12-03T00:04:24+00:00",
+ "gerado_em": "2026-12-03T23:56:54+00:00",
  "itens": [
   {
    "nome": "S&P 500",
    "simbolo": "^GSPC",
-   "data": "2026-12-02",
-   "ultimo": 7401.2598,
-   "var_dia_pct": -0.04
+   "data": "2026-12-03",
+   "ultimo": 7405.98,
+   "var_dia_pct": 0.06
   },
   {
    "nome": "Nasdaq 100",
    "simbolo": "^NDX",
-   "data": "2026-12-02",
-   "ultimo": 27367.5547,
-   "var_dia_pct": -0.57
+   "data": "2026-12-03",
+   "ultimo": 27610.9922,
+   "var_dia_pct": 0.89
   },
   {
    "nome": "Dow Jones",
    "simbolo": "^DJI",
-   "data": "2026-12-02",
-   "ultimo": 51257.3203,
-   "var_dia_pct": 0.63
+   "data": "2026-12-03",
+   "ultimo": 51156.8711,
+   "var_dia_pct": -0.2
   },
   {
    "nome": "Russell 2000",
    "simbolo": "^RUT",
-   "data": "2026-12-02",
-   "ultimo": 2781.239,
-   "var_dia_pct": 0.55
+   "data": "2026-12-03",
+   "ultimo": 2778.6965,
+   "var_dia_pct": -0.09
   },
   {
    "nome": "Ibovespa",
    "simbolo": "^BVSP",
-   "data": "2026-12-02",
-   "ultimo": 172625.3125,
-   "var_dia_pct": -1.15
+   "data": "2026-12-03",
+   "ultimo": 170703.0781,
+   "var_dia_pct": -1.11
   },
   {
    "nome": "VIX",
    "simbolo": "^VIX",
-   "data": "2026-12-02",
-   "ultimo": 18.38,
-   "var_dia_pct": -4.57
+   "data": "2026-12-03",
+   "ultimo": 18.46,
+   "var_dia_pct": 0.44
   },
   {
    "nome": "DXY",
    "simbolo": "DX-Y.NYB",
-   "data": "2026-12-02",
-   "ultimo": 104.842,
-   "var_dia_pct": 0.12
+   "data": "2026-12-03",
+   "ultimo": 105.051,
+   "var_dia_pct": 0.2
   },
   {
    "nome": "USD/BRL",
    "simbolo": "BRL=X",
-   "data": "2026-12-02",
-   "ultimo": 5.5907,
-   "var_dia_pct": 0.42
+   "data": "2026-12-03",
+   "ultimo": 5.647,
+   "var_dia_pct": 1.01
   },
   {
    "nome": "Treasury 10 anos",
    "simbolo": "^TNX",
-   "data": "2026-12-02",
+   "data": "2026-12-03",
    "ultimo": 5.076,
-   "var_dia_pct": 0.44
+   "var_dia_pct": -0.0
   },
   {
    "nome": "Ouro",
    "simbolo": "GC=F",
-   "data": "2026-12-02",
-   "ultimo": 3667.3,
-   "var_dia_pct": 1.09
+   "data": "2026-12-03",
+   "ultimo": 3753.1001,
+   "var_dia_pct": 2.0
   },
   {
    "nome": "Petróleo WTI",
    "simbolo": "CL=F",
-   "data": "2026-12-02",
-   "ultimo": 87.21,
-   "var_dia_pct": 0.93
+   "data": "2026-12-03",
+   "ultimo": 84.36,
+   "var_dia_pct": -3.02
   }
  ]
 }
