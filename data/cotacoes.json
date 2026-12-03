@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T22:45:36+00:00",
+ "gerado_em": "2026-12-03T23:52:17+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,8 +267,8 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-03",
-   "preco": 53873.7305,
-   "var_dia_pct": -8.48,
+   "preco": 53054.8203,
+   "var_dia_pct": -9.87,
    "max_dia": 59537.6133,
    "min_dia": 50902.6641
   },
@@ -276,8 +276,8 @@
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-03",
-   "preco": 1640.6801,
-   "var_dia_pct": -0.26,
+   "preco": 1617.3,
+   "var_dia_pct": -1.68,
    "max_dia": 1667.4685,
    "min_dia": 1487.3854
   },
@@ -933,7 +933,7 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-12-03",
-   "preco": 105.05,
+   "preco": 105.051,
    "var_dia_pct": 0.2,
    "max_dia": 105.101,
    "min_dia": 104.824
@@ -969,19 +969,19 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-12-03",
-   "preco": 3758.8,
-   "var_dia_pct": 2.16,
-   "max_dia": 3803.3999,
-   "min_dia": 3662.8999
+   "preco": 3752.3999,
+   "var_dia_pct": 1.98,
+   "max_dia": 3763.0,
+   "min_dia": 3751.0
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-12-03",
-   "preco": 84.36,
-   "var_dia_pct": -3.02,
-   "max_dia": 87.54,
-   "min_dia": 84.14
+   "preco": 84.35,
+   "var_dia_pct": -3.03,
+   "max_dia": 84.58,
+   "min_dia": 84.33
   },
   {
    "ticker": "Russell 2000",
@@ -1016,8 +1016,8 @@
    "data": "2026-12-03",
    "preco": 5.647,
    "var_dia_pct": 1.01,
-   "max_dia": 5.6858,
-   "min_dia": 5.5675
+   "max_dia": 5.647,
+   "min_dia": 5.647
   },
   {
    "ticker": "VIX",
