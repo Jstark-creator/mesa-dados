@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T09:16:15+00:00",
+ "gerado_em": "2026-12-04T11:04:10+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,8 +267,8 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-04",
-   "preco": 50772.2188,
-   "var_dia_pct": -3.77,
+   "preco": 51072.2891,
+   "var_dia_pct": -3.2,
    "max_dia": 53490.8828,
    "min_dia": 50093.6953
   },
@@ -276,8 +276,8 @@
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-04",
-   "preco": 1541.03,
-   "var_dia_pct": -4.34,
+   "preco": 1562.48,
+   "var_dia_pct": -3.01,
    "max_dia": 1621.7542,
    "min_dia": 1534.0582
   },
@@ -316,6 +316,15 @@
    "var_dia_pct": 1.02,
    "max_dia": 7.95,
    "min_dia": 7.69
+  },
+  {
+   "ticker": "AKAM",
+   "mercado": "eua",
+   "data": "2026-12-03",
+   "preco": 101.44,
+   "var_dia_pct": 6.81,
+   "max_dia": 104.25,
+   "min_dia": 97.01
   },
   {
    "ticker": "AMD",
@@ -924,9 +933,9 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-12-04",
-   "preco": 105.225,
-   "var_dia_pct": 0.18,
-   "max_dia": 105.26,
+   "preco": 105.282,
+   "var_dia_pct": 0.23,
+   "max_dia": 105.308,
    "min_dia": 105.041
   },
   {
@@ -960,8 +969,8 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-12-04",
-   "preco": 3664.5,
-   "var_dia_pct": -2.82,
+   "preco": 3667.6001,
+   "var_dia_pct": -2.74,
    "max_dia": 3778.7,
    "min_dia": 3653.8
   },
@@ -969,10 +978,10 @@
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-12-04",
-   "preco": 83.1,
-   "var_dia_pct": -1.49,
+   "preco": 82.57,
+   "var_dia_pct": -2.12,
    "max_dia": 84.58,
-   "min_dia": 82.91
+   "min_dia": 82.47
   },
   {
    "ticker": "Russell 2000",
@@ -1005,8 +1014,8 @@
    "ticker": "USD/BRL",
    "mercado": "mercado",
    "data": "2026-12-04",
-   "preco": 5.6664,
-   "var_dia_pct": 1.4,
+   "preco": 5.647,
+   "var_dia_pct": 1.05,
    "max_dia": 5.6664,
    "min_dia": 5.647
   },
@@ -1014,10 +1023,10 @@
    "ticker": "VIX",
    "mercado": "mercado",
    "data": "2026-12-04",
-   "preco": 21.14,
-   "var_dia_pct": 14.52,
+   "preco": 20.5,
+   "var_dia_pct": 11.05,
    "max_dia": 21.53,
-   "min_dia": 21.14
+   "min_dia": 20.42
   }
  ]
 }
