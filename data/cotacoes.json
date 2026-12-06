@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T22:50:44+00:00",
+ "gerado_em": "2026-12-06T01:13:46+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -266,20 +266,20 @@
   {
    "ticker": "BTC",
    "mercado": "cripto",
-   "data": "2026-12-05",
-   "preco": 43292.7891,
-   "var_dia_pct": -4.55,
-   "max_dia": 45419.4102,
-   "min_dia": 41185.4102
+   "data": "2026-12-06",
+   "preco": 43103.7617,
+   "var_dia_pct": -4.97,
+   "max_dia": 43298.875,
+   "min_dia": 43019.6719
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
-   "data": "2026-12-05",
-   "preco": 1327.89,
-   "var_dia_pct": -5.98,
-   "max_dia": 1422.0745,
-   "min_dia": 1262.8961
+   "data": "2026-12-06",
+   "preco": 1334.76,
+   "var_dia_pct": -5.49,
+   "max_dia": 1338.2627,
+   "min_dia": 1327.936
   },
   {
    "ticker": "AAOI",
@@ -406,15 +406,6 @@
    "var_dia_pct": -0.88,
    "max_dia": 117.6,
    "min_dia": 115.58
-  },
-  {
-   "ticker": "CAT",
-   "mercado": "eua",
-   "data": "2026-12-04",
-   "preco": 586.44,
-   "var_dia_pct": -1.62,
-   "max_dia": 593.57,
-   "min_dia": 581.07
   },
   {
    "ticker": "CHTR",
