@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T08:57:16+00:00",
+ "gerado_em": "2026-12-06T10:57:44+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,18 +267,18 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-06",
-   "preco": 43937.4883,
-   "var_dia_pct": 2.14,
-   "max_dia": 44387.2852,
+   "preco": 44899.8711,
+   "var_dia_pct": 4.37,
+   "max_dia": 44931.457,
    "min_dia": 42935.332
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-06",
-   "preco": 1396.49,
-   "var_dia_pct": 5.17,
-   "max_dia": 1407.6421,
+   "preco": 1412.64,
+   "var_dia_pct": 6.38,
+   "max_dia": 1413.7203,
    "min_dia": 1327.936
   },
   {
@@ -874,15 +874,6 @@
    "var_dia_pct": 1.29,
    "max_dia": 16.28,
    "min_dia": 14.795
-  },
-  {
-   "ticker": "UNG",
-   "mercado": "eua",
-   "data": "2026-12-04",
-   "preco": 10.0,
-   "var_dia_pct": -3.01,
-   "max_dia": 10.27,
-   "min_dia": 9.97
   },
   {
    "ticker": "VRT",
