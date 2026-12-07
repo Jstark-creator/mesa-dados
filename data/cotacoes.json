@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T22:52:44+00:00",
+ "gerado_em": "2026-12-07T01:17:53+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -266,20 +266,20 @@
   {
    "ticker": "BTC",
    "mercado": "cripto",
-   "data": "2026-12-06",
-   "preco": 45683.0781,
-   "var_dia_pct": 6.19,
-   "max_dia": 47126.2266,
-   "min_dia": 42935.332
+   "data": "2026-12-07",
+   "preco": 46334.5195,
+   "var_dia_pct": 7.71,
+   "max_dia": 46594.9492,
+   "min_dia": 45856.2578
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
-   "data": "2026-12-06",
-   "preco": 1424.8,
-   "var_dia_pct": 7.3,
-   "max_dia": 1456.1469,
-   "min_dia": 1327.936
+   "data": "2026-12-07",
+   "preco": 1435.45,
+   "var_dia_pct": 8.1,
+   "max_dia": 1435.3817,
+   "min_dia": 1416.4012
   },
   {
    "ticker": "AAOI",
@@ -660,6 +660,15 @@
    "min_dia": 103.19
   },
   {
+   "ticker": "LRCX",
+   "mercado": "eua",
+   "data": "2026-12-04",
+   "preco": 196.5,
+   "var_dia_pct": -6.85,
+   "max_dia": 200.78,
+   "min_dia": 194.1
+  },
+  {
    "ticker": "LUNR",
    "mercado": "eua",
    "data": "2026-12-04",
@@ -924,10 +933,10 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-12-06",
-   "preco": 104.945,
-   "var_dia_pct": 0.04,
-   "max_dia": 105.308,
-   "min_dia": 104.65
+   "preco": 104.899,
+   "var_dia_pct": -0.0,
+   "max_dia": 105.004,
+   "min_dia": 104.878
   },
   {
    "ticker": "Dow Jones",
@@ -959,20 +968,20 @@
   {
    "ticker": "Ouro",
    "mercado": "mercado",
-   "data": "2026-12-04",
-   "preco": 3783.3,
-   "var_dia_pct": 0.33,
-   "max_dia": 3821.8,
-   "min_dia": 3653.6001
+   "data": "2026-12-06",
+   "preco": 3816.6001,
+   "var_dia_pct": 0.88,
+   "max_dia": 3847.8,
+   "min_dia": 3810.1001
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
-   "data": "2026-12-04",
-   "preco": 83.15,
-   "var_dia_pct": -1.43,
-   "max_dia": 84.58,
-   "min_dia": 81.65
+   "data": "2026-12-06",
+   "preco": 83.25,
+   "var_dia_pct": 0.12,
+   "max_dia": 83.46,
+   "min_dia": 82.86
   },
   {
    "ticker": "Russell 2000",
@@ -1004,9 +1013,9 @@
   {
    "ticker": "USD/BRL",
    "mercado": "mercado",
-   "data": "2026-12-06",
-   "preco": 5.6846,
-   "var_dia_pct": 0.46,
+   "data": "2026-12-07",
+   "preco": 5.7004,
+   "var_dia_pct": 0.74,
    "max_dia": 5.7004,
    "min_dia": 5.6846
   },
