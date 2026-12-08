@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-06T01:39+00:00",
- "candle": "2026-12-04",
+ "gerado_em": "2026-12-08T01:45+00:00",
+ "candle": "2026-12-06",
  "regras": "playbooks/cripto.md v1",
  "e1": [
   {
@@ -13,9 +13,9 @@
     "entrada": 86604.375,
     "preco_saida": 81646.83808889533
    },
-   "preco": 45358.29,
-   "mm200": 71026.12,
-   "funding_pct_8h": 0.0024
+   "preco": 46408.95,
+   "mm200": 70702.22,
+   "funding_pct_8h": -0.0005
   },
   {
    "ativo": "BTC",
@@ -24,18 +24,18 @@
    "entrada_data": "2026-11-13",
    "entrada": 71342.96875,
    "stop": 75881.89597626538,
-   "fechamento": 45358.2890625,
+   "fechamento": 46408.94921875,
    "nivel_saida": 62104.90234375,
-   "resultado_R": 5.72,
+   "resultado_R": 5.49,
    "ultima_saida": {
     "saida": "2026-06-15",
     "motivo": "canal",
     "entrada": 75488.3125,
     "preco_saida": 65711.109375
    },
-   "preco": 45358.29,
-   "mm200": 71026.12,
-   "funding_pct_8h": 0.0024
+   "preco": 46408.95,
+   "mm200": 70702.22,
+   "funding_pct_8h": -0.0005
   },
   {
    "ativo": "ETH",
@@ -47,9 +47,9 @@
     "entrada": 2251.444091796875,
     "preco_saida": 2249.498291015625
    },
-   "preco": 1412.35,
-   "mm200": 2085.34,
-   "funding_pct_8h": -0.0035
+   "preco": 1431.27,
+   "mm200": 2077.95,
+   "funding_pct_8h": 0.0027
   },
   {
    "ativo": "ETH",
@@ -58,18 +58,18 @@
    "entrada_data": "2026-11-09",
    "entrada": 2120.980224609375,
    "stop": 2311.687684286703,
-   "fechamento": 1412.350341796875,
+   "fechamento": 1431.2723388671875,
    "nivel_saida": 1750.4844970703125,
-   "resultado_R": 3.72,
+   "resultado_R": 3.62,
    "ultima_saida": {
     "saida": "2026-06-16",
     "motivo": "canal",
     "entrada": 2179.8544921875,
     "preco_saida": 1794.93798828125
    },
-   "preco": 1412.35,
-   "mm200": 2085.34,
-   "funding_pct_8h": -0.0035
+   "preco": 1431.27,
+   "mm200": 2077.95,
+   "funding_pct_8h": 0.0027
   }
  ],
  "e2": {
@@ -79,20 +79,20 @@
   "nota": "Carteira do sistema: 0/3 vagas ocupadas. As vagas REAIS vêm do Journal: o agente usa as posições reais; dentro_do_limite considera só a carteira do sistema."
  },
  "acumulo_btc": {
-  "mayer": 0.64,
+  "mayer": 0.66,
   "multiplicador_aporte": 3,
-  "fear_greed": 8,
+  "fear_greed": 7,
   "regra": "<0,8 → 3x · 0,8–1,0 → 2x · 1,0–1,5 → 1x · 1,5–2,4 → 0,5x · >2,4 → pausa (sobra vai pra reserva)"
  },
  "acumulo": {
   "BTC": {
-   "mayer": 0.64,
+   "mayer": 0.66,
    "multiplicador_aporte": 3,
-   "fear_greed": 8,
+   "fear_greed": 7,
    "regra": "<0,8 → 3x · 0,8–1,0 → 2x · 1,0–1,5 → 1x · 1,5–2,4 → 0,5x · >2,4 → pausa (sobra vai pra reserva)"
   },
   "ETH": {
-   "mayer": 0.68,
+   "mayer": 0.69,
    "multiplicador_aporte": 3
   }
  },
