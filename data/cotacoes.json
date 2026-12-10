@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T03:46:57+00:00",
+ "gerado_em": "2026-12-10T05:49:54+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,17 +267,17 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-10",
-   "preco": 48987.7891,
-   "var_dia_pct": 3.57,
+   "preco": 48604.4102,
+   "var_dia_pct": 2.76,
    "max_dia": 50426.25,
-   "min_dia": 48814.9492
+   "min_dia": 48577.1797
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-10",
-   "preco": 1483.1899,
-   "var_dia_pct": 3.8,
+   "preco": 1475.85,
+   "var_dia_pct": 3.29,
    "max_dia": 1509.8024,
    "min_dia": 1470.0895
   },
@@ -932,9 +932,9 @@
   {
    "ticker": "DXY",
    "mercado": "mercado",
-   "data": "2026-12-09",
-   "preco": 104.644,
-   "var_dia_pct": -0.09,
+   "data": "2026-12-10",
+   "preco": 104.653,
+   "var_dia_pct": 0.0,
    "max_dia": 104.718,
    "min_dia": 104.563
   },
@@ -962,24 +962,24 @@
    "data": "2026-12-09",
    "preco": 26852.4395,
    "var_dia_pct": 0.6,
-   "max_dia": 26914.2637,
-   "min_dia": 26352.2656
+   "max_dia": 26914.2598,
+   "min_dia": 26352.2695
   },
   {
    "ticker": "Ouro",
    "mercado": "mercado",
-   "data": "2026-12-09",
-   "preco": 3808.8,
-   "var_dia_pct": 0.31,
+   "data": "2026-12-10",
+   "preco": 3810.6001,
+   "var_dia_pct": 0.23,
    "max_dia": 3867.1001,
    "min_dia": 3777.1001
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
-   "data": "2026-12-09",
-   "preco": 81.78,
-   "var_dia_pct": -0.62,
+   "data": "2026-12-10",
+   "preco": 82.0,
+   "var_dia_pct": -0.01,
    "max_dia": 82.38,
    "min_dia": 81.21
   },
@@ -987,10 +987,10 @@
    "ticker": "Russell 2000",
    "mercado": "mercado",
    "data": "2026-12-09",
-   "preco": 2734.8547,
+   "preco": 2734.8601,
    "var_dia_pct": 0.68,
-   "max_dia": 2742.052,
-   "min_dia": 2699.6953
+   "max_dia": 2742.05,
+   "min_dia": 2699.7
   },
   {
    "ticker": "S&P 500",
@@ -1025,8 +1025,8 @@
    "data": "2026-12-09",
    "preco": 20.73,
    "var_dia_pct": -5.04,
-   "max_dia": 23.33,
-   "min_dia": 20.47
+   "max_dia": 0.0,
+   "min_dia": 0.0
   }
  ]
 }
