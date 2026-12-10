@@ -1,9 +1,7 @@
 {
- "gerado_em": "2026-12-09T23:19:51+00:00",
- "ativos_ok": 102,
+ "gerado_em": "2026-12-10T23:35:58+00:00",
+ "ativos_ok": 103,
  "ativos_total": 103,
- "falhas": [
-  "APO"
- ],
+ "falhas": [],
  "sinais": 0
 }
