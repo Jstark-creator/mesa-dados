@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10T21:50:16+00:00",
+ "gerado_em": "2026-12-10T23:28:58+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -107,7 +107,7 @@
    "data": "2026-12-10",
    "preco": 27.4,
    "var_dia_pct": -0.72,
-   "max_dia": 27.41,
+   "max_dia": 27.42,
    "min_dia": 26.86
   },
   {
@@ -144,7 +144,7 @@
    "preco": 9.58,
    "var_dia_pct": -2.34,
    "max_dia": 9.76,
-   "min_dia": 9.4
+   "min_dia": 9.38
   },
   {
    "ticker": "MGLU3",
@@ -267,19 +267,19 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-10",
-   "preco": 47342.5781,
-   "var_dia_pct": -6.1,
+   "preco": 47128.7383,
+   "var_dia_pct": -6.53,
    "max_dia": 50426.25,
-   "min_dia": 47209.3711
+   "min_dia": 46940.1445
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-10",
-   "preco": 1459.05,
-   "var_dia_pct": -3.35,
+   "preco": 1452.04,
+   "var_dia_pct": -3.81,
    "max_dia": 1509.8024,
-   "min_dia": 1450.3036
+   "min_dia": 1446.4159
   },
   {
    "ticker": "AAOI",
@@ -540,7 +540,7 @@
    "preco": 338.14,
    "var_dia_pct": -4.13,
    "max_dia": 347.565,
-   "min_dia": 338.17
+   "min_dia": 338.14
   },
   {
    "ticker": "GOOGL",
@@ -558,7 +558,7 @@
    "preco": 30.23,
    "var_dia_pct": -3.94,
    "max_dia": 31.36,
-   "min_dia": 30.175
+   "min_dia": 30.1775
   },
   {
    "ticker": "HD",
@@ -720,7 +720,7 @@
    "preco": 64.33,
    "var_dia_pct": -8.23,
    "max_dia": 69.13,
-   "min_dia": 63.48
+   "min_dia": 63.5
   },
   {
    "ticker": "NCLH",
@@ -846,7 +846,7 @@
    "preco": 1.84,
    "var_dia_pct": -6.6,
    "max_dia": 1.955,
-   "min_dia": 1.805
+   "min_dia": 1.8
   },
   {
    "ticker": "TSLA",
@@ -933,7 +933,7 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-12-10",
-   "preco": 105.695,
+   "preco": 105.697,
    "var_dia_pct": 1.0,
    "max_dia": 105.762,
    "min_dia": 104.444
@@ -969,19 +969,19 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-12-10",
-   "preco": 3707.2,
-   "var_dia_pct": -2.49,
-   "max_dia": 3867.1001,
-   "min_dia": 3706.8999
+   "preco": 3705.8999,
+   "var_dia_pct": -2.52,
+   "max_dia": 3712.6001,
+   "min_dia": 3703.5
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-12-10",
-   "preco": 81.43,
-   "var_dia_pct": -0.71,
-   "max_dia": 83.1,
-   "min_dia": 81.21
+   "preco": 81.31,
+   "var_dia_pct": -0.85,
+   "max_dia": 81.39,
+   "min_dia": 81.1
   },
   {
    "ticker": "Russell 2000",
@@ -1014,10 +1014,10 @@
    "ticker": "USD/BRL",
    "mercado": "mercado",
    "data": "2026-12-10",
-   "preco": 5.7666,
-   "var_dia_pct": 0.98,
-   "max_dia": 5.7831,
-   "min_dia": 5.6774
+   "preco": 5.7633,
+   "var_dia_pct": 0.92,
+   "max_dia": 5.7633,
+   "min_dia": 5.7633
   },
   {
    "ticker": "VIX",
