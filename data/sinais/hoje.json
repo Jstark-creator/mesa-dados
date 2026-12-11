@@ -1,6 +1,53 @@
 {
- "gerado_em": "2026-12-10T23:35:58+00:00",
+ "gerado_em": "2026-12-11T23:21:08+00:00",
  "playbook": "M3 v2.1",
  "obs": "armado = padrão de 3 candles fechou, entrada no rompimento da abertura de c1 no próximo pregão; acionado = rompimento já ocorreu no último candle; preliminar = true quando o último candle ainda não fechou (sinal pode mudar até o fechamento)",
- "sinais": []
+ "sinais": [
+  {
+   "ticker": "CVNA",
+   "versao": "M3 v2.1",
+   "direcao": "compra",
+   "estado": "armado",
+   "data": "2026-12-11",
+   "data_c1": "2026-12-09",
+   "entrada": 78.0,
+   "stop": 71.7705,
+   "alvo": 85.189,
+   "alvo_provisorio": true,
+   "fechamento": 77.97,
+   "ifr14": 61.71,
+   "atr14": 3.6809,
+   "mm200": 68.1174,
+   "volume_rel": 1.41,
+   "hv20": 0.5305,
+   "hv_pct": 0.274,
+   "risco_pct": 7.99,
+   "retorno_pct": 9.22,
+   "rr_ativo": 1.15,
+   "mercado": "eua",
+   "tier": "tier3",
+   "preliminar": false,
+   "iv_percentil": 0.274,
+   "iv_fonte": "aproximação pela volatilidade realizada",
+   "veiculo": "call_atm",
+   "opcao": {
+    "vencimento": "2027-02-19",
+    "dias": 70,
+    "iv_atm": 0.6082,
+    "estrutura": "Compra de call ATM",
+    "strike": 80.0,
+    "delta": 0.53,
+    "premio_meio": 7.45,
+    "bid": 6.7,
+    "ask": 8.2,
+    "spread_pct": 20.1,
+    "open_interest": 1533,
+    "contratos_cheio": 0,
+    "contratos_meio": 0,
+    "custo_por_contrato": 745.0,
+    "viavel_cheio": false,
+    "viavel_meio": false
+   }
+  }
+ ]
 }
