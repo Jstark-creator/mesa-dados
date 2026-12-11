@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T03:43:58+00:00",
+ "gerado_em": "2026-12-11T05:45:23+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,8 +267,8 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-11",
-   "preco": 46640.7695,
-   "var_dia_pct": -7.5,
+   "preco": 46591.8008,
+   "var_dia_pct": -7.59,
    "max_dia": 47393.3438,
    "min_dia": 46462.082
   },
@@ -276,8 +276,8 @@
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-11",
-   "preco": 1448.51,
-   "var_dia_pct": -4.05,
+   "preco": 1443.84,
+   "var_dia_pct": -4.36,
    "max_dia": 1462.5444,
    "min_dia": 1440.6736
   },
@@ -932,10 +932,10 @@
   {
    "ticker": "DXY",
    "mercado": "mercado",
-   "data": "2026-12-10",
-   "preco": 105.646,
-   "var_dia_pct": 0.95,
-   "max_dia": 105.656,
+   "data": "2026-12-11",
+   "preco": 105.62,
+   "var_dia_pct": -0.05,
+   "max_dia": 105.695,
    "min_dia": 105.546
   },
   {
@@ -960,37 +960,37 @@
    "ticker": "Nasdaq 100",
    "mercado": "mercado",
    "data": "2026-12-10",
-   "preco": 25980.1172,
+   "preco": 25980.1191,
    "var_dia_pct": -3.25,
-   "max_dia": 26994.9961,
-   "min_dia": 25946.6426
+   "max_dia": 26995.0,
+   "min_dia": 25946.6406
   },
   {
    "ticker": "Ouro",
    "mercado": "mercado",
-   "data": "2026-12-10",
-   "preco": 3675.7,
-   "var_dia_pct": -3.32,
+   "data": "2026-12-11",
+   "preco": 3677.0,
+   "var_dia_pct": -1.84,
    "max_dia": 3712.6001,
-   "min_dia": 3663.3999
+   "min_dia": 3662.3999
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
-   "data": "2026-12-10",
-   "preco": 80.19,
-   "var_dia_pct": -2.22,
+   "data": "2026-12-11",
+   "preco": 79.56,
+   "var_dia_pct": -2.87,
    "max_dia": 81.39,
-   "min_dia": 80.05
+   "min_dia": 79.42
   },
   {
    "ticker": "Russell 2000",
    "mercado": "mercado",
    "data": "2026-12-10",
-   "preco": 2653.0259,
+   "preco": 2653.03,
    "var_dia_pct": -2.99,
-   "max_dia": 2718.8557,
-   "min_dia": 2651.5857
+   "max_dia": 2718.8601,
+   "min_dia": 2651.5901
   },
   {
    "ticker": "S&P 500",
@@ -1025,8 +1025,8 @@
    "data": "2026-12-10",
    "preco": 26.23,
    "var_dia_pct": 26.53,
-   "max_dia": 26.53,
-   "min_dia": 19.89
+   "max_dia": 0.0,
+   "min_dia": 0.0
   }
  ]
 }
