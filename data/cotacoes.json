@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T09:55:26+00:00",
+ "gerado_em": "2026-12-11T11:40:02+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,8 +267,8 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-11",
-   "preco": 46788.8398,
-   "var_dia_pct": -0.19,
+   "preco": 46885.3086,
+   "var_dia_pct": 0.02,
    "max_dia": 47393.3438,
    "min_dia": 46239.5117
   },
@@ -276,9 +276,9 @@
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-11",
-   "preco": 1451.26,
-   "var_dia_pct": 0.22,
-   "max_dia": 1462.5444,
+   "preco": 1457.38,
+   "var_dia_pct": 0.64,
+   "max_dia": 1465.1663,
    "min_dia": 1430.3977
   },
   {
@@ -933,10 +933,10 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 105.104,
-   "var_dia_pct": -0.54,
+   "preco": 105.145,
+   "var_dia_pct": -0.5,
    "max_dia": 105.695,
-   "min_dia": 105.039
+   "min_dia": 104.951
   },
   {
    "ticker": "Dow Jones",
@@ -969,19 +969,19 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 3749.1001,
-   "var_dia_pct": 0.09,
-   "max_dia": 3755.3,
+   "preco": 3752.6001,
+   "var_dia_pct": 0.18,
+   "max_dia": 3758.1001,
    "min_dia": 3662.3
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 77.98,
-   "var_dia_pct": -4.8,
+   "preco": 77.65,
+   "var_dia_pct": -5.2,
    "max_dia": 81.39,
-   "min_dia": 77.55
+   "min_dia": 76.95
   },
   {
    "ticker": "Russell 2000",
@@ -1014,8 +1014,8 @@
    "ticker": "USD/BRL",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 5.775,
-   "var_dia_pct": 1.73,
+   "preco": 5.7633,
+   "var_dia_pct": 1.53,
    "max_dia": 5.7792,
    "min_dia": 5.7633
   },
@@ -1023,10 +1023,10 @@
    "ticker": "VIX",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 27.16,
-   "var_dia_pct": 3.55,
+   "preco": 25.65,
+   "var_dia_pct": -2.21,
    "max_dia": 27.95,
-   "min_dia": 27.0
+   "min_dia": 25.5
   }
  ]
 }
