@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T15:10:21+00:00",
+ "gerado_em": "2026-12-12T17:14:24+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,18 +267,18 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-12",
-   "preco": 48085.5312,
-   "var_dia_pct": 2.46,
-   "max_dia": 48138.1602,
+   "preco": 47830.9219,
+   "var_dia_pct": 1.92,
+   "max_dia": 48234.8438,
    "min_dia": 46934.4688
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-12",
-   "preco": 1473.48,
-   "var_dia_pct": 1.72,
-   "max_dia": 1474.651,
+   "preco": 1461.88,
+   "var_dia_pct": 0.91,
+   "max_dia": 1474.3386,
    "min_dia": 1448.7328
   },
   {
@@ -757,15 +757,6 @@
    "var_dia_pct": 1.56,
    "max_dia": 128.92,
    "min_dia": 123.88
-  },
-  {
-   "ticker": "NVO",
-   "mercado": "eua",
-   "data": "2026-12-11",
-   "preco": 40.67,
-   "var_dia_pct": 0.25,
-   "max_dia": 41.48,
-   "min_dia": 40.67
   },
   {
    "ticker": "OKLO",
