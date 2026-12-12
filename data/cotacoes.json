@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T03:32:32+00:00",
+ "gerado_em": "2026-12-12T05:33:31+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,18 +267,18 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-12",
-   "preco": 47417.8203,
-   "var_dia_pct": 1.15,
-   "max_dia": 47541.1797,
+   "preco": 47469.1602,
+   "var_dia_pct": 1.26,
+   "max_dia": 47627.6719,
    "min_dia": 46934.4688
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-12",
-   "preco": 1456.13,
-   "var_dia_pct": 0.56,
-   "max_dia": 1458.9388,
+   "preco": 1457.1899,
+   "var_dia_pct": 0.63,
+   "max_dia": 1461.4897,
    "min_dia": 1448.7328
   },
   {
@@ -933,10 +933,10 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 105.493,
-   "var_dia_pct": -0.17,
-   "max_dia": 105.695,
-   "min_dia": 104.951
+   "preco": 105.51,
+   "var_dia_pct": -0.15,
+   "max_dia": 105.7,
+   "min_dia": 104.95
   },
   {
    "ticker": "Dow Jones",
@@ -960,17 +960,17 @@
    "ticker": "Nasdaq 100",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 26312.8457,
+   "preco": 26312.8496,
    "var_dia_pct": 1.28,
-   "max_dia": 26496.6055,
+   "max_dia": 26496.6094,
    "min_dia": 25946.8301
   },
   {
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 3753.3999,
-   "var_dia_pct": 0.2,
+   "preco": 3743.7,
+   "var_dia_pct": -0.06,
    "max_dia": 3763.1001,
    "min_dia": 3662.3
   },
@@ -978,8 +978,8 @@
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 76.95,
-   "var_dia_pct": -6.06,
+   "preco": 77.2,
+   "var_dia_pct": -5.75,
    "max_dia": 81.39,
    "min_dia": 75.68
   },
@@ -987,10 +987,10 @@
    "ticker": "Russell 2000",
    "mercado": "mercado",
    "data": "2026-12-11",
-   "preco": 2646.1592,
+   "preco": 2646.1599,
    "var_dia_pct": -0.26,
-   "max_dia": 2673.5254,
-   "min_dia": 2636.4021
+   "max_dia": 2673.53,
+   "min_dia": 2636.3999
   },
   {
    "ticker": "S&P 500",
