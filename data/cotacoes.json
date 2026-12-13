@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T03:49:42+00:00",
+ "gerado_em": "2026-12-13T06:07:01+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,18 +267,18 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-13",
-   "preco": 47993.1484,
-   "var_dia_pct": 2.26,
-   "max_dia": 48075.3789,
+   "preco": 48386.4805,
+   "var_dia_pct": 3.1,
+   "max_dia": 48487.7891,
    "min_dia": 47595.4258
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-13",
-   "preco": 1471.52,
-   "var_dia_pct": 1.58,
-   "max_dia": 1473.9666,
+   "preco": 1487.55,
+   "var_dia_pct": 2.69,
+   "max_dia": 1488.6538,
    "min_dia": 1457.5067
   },
   {
@@ -649,6 +649,15 @@
    "var_dia_pct": 3.27,
    "max_dia": 22.61,
    "min_dia": 22.15
+  },
+  {
+   "ticker": "LQD",
+   "mercado": "eua",
+   "data": "2026-12-11",
+   "preco": 103.79,
+   "var_dia_pct": 0.04,
+   "max_dia": 104.06,
+   "min_dia": 103.76
   },
   {
    "ticker": "LRCX",
