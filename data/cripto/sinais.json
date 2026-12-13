@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-12T02:02+00:00",
- "candle": "2026-12-10",
+ "gerado_em": "2026-12-13T02:07+00:00",
+ "candle": "2026-12-11",
  "regras": "playbooks/cripto.md v1",
  "e1": [
   {
@@ -13,9 +13,9 @@
     "entrada": 86604.375,
     "preco_saida": 81646.83808889533
    },
-   "preco": 46876.63,
-   "mm200": 70128.79,
-   "funding_pct_8h": -0.0059
+   "preco": 46930.45,
+   "mm200": 69977.05,
+   "funding_pct_8h": -0.0078
   },
   {
    "ativo": "BTC",
@@ -24,18 +24,18 @@
    "entrada_data": "2026-11-13",
    "entrada": 71342.96875,
    "stop": 75881.89597626538,
-   "fechamento": 46876.62890625,
+   "fechamento": 46930.4453125,
    "nivel_saida": 61417.125,
-   "resultado_R": 5.39,
+   "resultado_R": 5.38,
    "ultima_saida": {
     "saida": "2026-06-15",
     "motivo": "canal",
     "entrada": 75488.3125,
     "preco_saida": 65711.109375
    },
-   "preco": 46876.63,
-   "mm200": 70128.79,
-   "funding_pct_8h": -0.0059
+   "preco": 46930.45,
+   "mm200": 69977.05,
+   "funding_pct_8h": -0.0078
   },
   {
    "ativo": "ETH",
@@ -47,9 +47,9 @@
     "entrada": 2251.444091796875,
     "preco_saida": 2249.498291015625
    },
-   "preco": 1448.06,
-   "mm200": 2065.05,
-   "funding_pct_8h": -0.0003
+   "preco": 1448.63,
+   "mm200": 2061.73,
+   "funding_pct_8h": -0.003
   },
   {
    "ativo": "ETH",
@@ -58,7 +58,7 @@
    "entrada_data": "2026-11-09",
    "entrada": 2120.980224609375,
    "stop": 2311.687684286703,
-   "fechamento": 1448.0616455078125,
+   "fechamento": 1448.6273193359375,
    "nivel_saida": 1722.6072998046875,
    "resultado_R": 3.53,
    "ultima_saida": {
@@ -67,9 +67,9 @@
     "entrada": 2179.8544921875,
     "preco_saida": 1794.93798828125
    },
-   "preco": 1448.06,
-   "mm200": 2065.05,
-   "funding_pct_8h": -0.0003
+   "preco": 1448.63,
+   "mm200": 2061.73,
+   "funding_pct_8h": -0.003
   }
  ],
  "e2": {
