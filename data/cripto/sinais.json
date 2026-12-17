@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T11:48+00:00",
+ "gerado_em": "2026-12-17T06:06+00:00",
  "candle": "2026-12-15",
  "regras": "playbooks/cripto.md v1",
  "e1": [
@@ -15,7 +15,7 @@
    },
    "preco": 44234.39,
    "mm200": 69417.24,
-   "funding_pct_8h": 0.0046
+   "funding_pct_8h": 0.0074
   },
   {
    "ativo": "BTC",
@@ -35,7 +35,7 @@
    },
    "preco": 44234.39,
    "mm200": 69417.24,
-   "funding_pct_8h": 0.0046
+   "funding_pct_8h": 0.0074
   },
   {
    "ativo": "ETH",
@@ -49,7 +49,7 @@
    },
    "preco": 1379.59,
    "mm200": 2049.62,
-   "funding_pct_8h": 0.0068
+   "funding_pct_8h": 0.0014
   },
   {
    "ativo": "ETH",
@@ -69,7 +69,7 @@
    },
    "preco": 1379.59,
    "mm200": 2049.62,
-   "funding_pct_8h": 0.0068
+   "funding_pct_8h": 0.0014
   }
  ],
  "e2": {
@@ -81,14 +81,14 @@
  "acumulo_btc": {
   "mayer": 0.64,
   "multiplicador_aporte": 3,
-  "fear_greed": 6,
+  "fear_greed": 8,
   "regra": "<0,8 → 3x · 0,8–1,0 → 2x · 1,0–1,5 → 1x · 1,5–2,4 → 0,5x · >2,4 → pausa (sobra vai pra reserva)"
  },
  "acumulo": {
   "BTC": {
    "mayer": 0.64,
    "multiplicador_aporte": 3,
-   "fear_greed": 6,
+   "fear_greed": 8,
    "regra": "<0,8 → 3x · 0,8–1,0 → 2x · 1,0–1,5 → 1x · 1,5–2,4 → 0,5x · >2,4 → pausa (sobra vai pra reserva)"
   },
   "ETH": {
