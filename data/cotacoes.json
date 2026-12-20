@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T19:59:01+00:00",
+ "gerado_em": "2026-12-20T23:27:46+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,19 +267,19 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-20",
-   "preco": 46850.3789,
-   "var_dia_pct": -0.42,
+   "preco": 46311.7188,
+   "var_dia_pct": -1.56,
    "max_dia": 47361.457,
-   "min_dia": 46065.4805
+   "min_dia": 45879.4375
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-20",
-   "preco": 1554.16,
-   "var_dia_pct": -0.59,
+   "preco": 1536.64,
+   "var_dia_pct": -1.71,
    "max_dia": 1580.9197,
-   "min_dia": 1522.3596
+   "min_dia": 1522.3019
   },
   {
    "ticker": "AAOI",
@@ -462,15 +462,6 @@
    "min_dia": 246.86
   },
   {
-   "ticker": "CSCO",
-   "mercado": "eua",
-   "data": "2026-12-18",
-   "preco": 130.97,
-   "var_dia_pct": 4.59,
-   "max_dia": 132.32,
-   "min_dia": 125.68
-  },
-  {
    "ticker": "CVNA",
    "mercado": "eua",
    "data": "2026-12-18",
@@ -649,6 +640,15 @@
    "var_dia_pct": 0.14,
    "max_dia": 21.99,
    "min_dia": 21.54
+  },
+  {
+   "ticker": "LQD",
+   "mercado": "eua",
+   "data": "2026-12-18",
+   "preco": 103.2,
+   "var_dia_pct": 0.2,
+   "max_dia": 103.29,
+   "min_dia": 103.03
   },
   {
    "ticker": "LRCX",
@@ -923,11 +923,11 @@
   {
    "ticker": "DXY",
    "mercado": "mercado",
-   "data": "2026-12-18",
-   "preco": 106.29,
-   "var_dia_pct": 0.23,
-   "max_dia": 106.47,
-   "min_dia": 105.81
+   "data": "2026-12-20",
+   "preco": 106.399,
+   "var_dia_pct": 0.1,
+   "max_dia": 106.417,
+   "min_dia": 106.381
   },
   {
    "ticker": "Dow Jones",
@@ -959,20 +959,20 @@
   {
    "ticker": "Ouro",
    "mercado": "mercado",
-   "data": "2026-12-18",
-   "preco": 3677.8999,
-   "var_dia_pct": -1.52,
-   "max_dia": 3731.8,
-   "min_dia": 3644.2
+   "data": "2026-12-20",
+   "preco": 3683.3999,
+   "var_dia_pct": 0.15,
+   "max_dia": 3687.8999,
+   "min_dia": 3674.2
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
-   "data": "2026-12-18",
-   "preco": 80.69,
-   "var_dia_pct": -1.01,
-   "max_dia": 81.53,
-   "min_dia": 79.85
+   "data": "2026-12-20",
+   "preco": 81.01,
+   "var_dia_pct": -0.3,
+   "max_dia": 81.26,
+   "min_dia": 80.91
   },
   {
    "ticker": "Russell 2000",
