@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T23:27:46+00:00",
+ "gerado_em": "2026-12-21T05:24:17+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -266,20 +266,20 @@
   {
    "ticker": "BTC",
    "mercado": "cripto",
-   "data": "2026-12-20",
-   "preco": 46311.7188,
-   "var_dia_pct": -1.56,
-   "max_dia": 47361.457,
-   "min_dia": 45879.4375
+   "data": "2026-12-21",
+   "preco": 45529.7617,
+   "var_dia_pct": -3.22,
+   "max_dia": 46405.5391,
+   "min_dia": 45454.918
   },
   {
    "ticker": "ETH",
    "mercado": "cripto",
-   "data": "2026-12-20",
-   "preco": 1536.64,
-   "var_dia_pct": -1.71,
-   "max_dia": 1580.9197,
-   "min_dia": 1522.3019
+   "data": "2026-12-21",
+   "preco": 1504.96,
+   "var_dia_pct": -3.74,
+   "max_dia": 1540.6962,
+   "min_dia": 1497.2413
   },
   {
    "ticker": "AAOI",
@@ -460,6 +460,15 @@
    "var_dia_pct": 5.82,
    "max_dia": 262.9,
    "min_dia": 246.86
+  },
+  {
+   "ticker": "CSCO",
+   "mercado": "eua",
+   "data": "2026-12-18",
+   "preco": 130.97,
+   "var_dia_pct": 4.59,
+   "max_dia": 132.32,
+   "min_dia": 125.68
   },
   {
    "ticker": "CVNA",
@@ -923,11 +932,11 @@
   {
    "ticker": "DXY",
    "mercado": "mercado",
-   "data": "2026-12-20",
-   "preco": 106.399,
-   "var_dia_pct": 0.1,
-   "max_dia": 106.417,
-   "min_dia": 106.381
+   "data": "2026-12-21",
+   "preco": 106.323,
+   "var_dia_pct": 0.03,
+   "max_dia": 106.418,
+   "min_dia": 106.228
   },
   {
    "ticker": "Dow Jones",
@@ -959,20 +968,20 @@
   {
    "ticker": "Ouro",
    "mercado": "mercado",
-   "data": "2026-12-20",
-   "preco": 3683.3999,
-   "var_dia_pct": 0.15,
-   "max_dia": 3687.8999,
-   "min_dia": 3674.2
+   "data": "2026-12-21",
+   "preco": 3680.8999,
+   "var_dia_pct": 0.08,
+   "max_dia": 3707.6001,
+   "min_dia": 3661.6001
   },
   {
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
-   "data": "2026-12-20",
-   "preco": 81.01,
-   "var_dia_pct": -0.3,
-   "max_dia": 81.26,
-   "min_dia": 80.91
+   "data": "2026-12-21",
+   "preco": 81.25,
+   "var_dia_pct": 0.0,
+   "max_dia": 81.47,
+   "min_dia": 80.77
   },
   {
    "ticker": "Russell 2000",
@@ -1004,9 +1013,9 @@
   {
    "ticker": "USD/BRL",
    "mercado": "mercado",
-   "data": "2026-12-20",
-   "preco": 5.6522,
-   "var_dia_pct": -0.2,
+   "data": "2026-12-21",
+   "preco": 5.6782,
+   "var_dia_pct": 0.25,
    "max_dia": 5.6782,
    "min_dia": 5.6522
   },
