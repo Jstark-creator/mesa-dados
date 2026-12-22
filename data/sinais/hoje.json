@@ -1,35 +1,6 @@
 {
- "gerado_em": "2026-12-19T01:17:41+00:00",
+ "gerado_em": "2026-12-22T03:20:35+00:00",
  "playbook": "M3 v2.1",
  "obs": "armado = padrão de 3 candles fechou, entrada no rompimento da abertura de c1 no próximo pregão; acionado = rompimento já ocorreu no último candle; preliminar = true quando o último candle ainda não fechou (sinal pode mudar até o fechamento)",
- "sinais": [
-  {
-   "ticker": "APP",
-   "versao": "M3 v2.1",
-   "direcao": "compra",
-   "estado": "acionado",
-   "data": "2026-12-17",
-   "data_c1": "2026-12-14",
-   "entrada": 456.54,
-   "stop": 413.3576,
-   "alvo": 499.87,
-   "alvo_provisorio": false,
-   "fechamento": 450.08,
-   "ifr14": 64.65,
-   "atr14": 25.5448,
-   "mm200": 404.188,
-   "volume_rel": 1.3,
-   "hv20": 0.7064,
-   "hv_pct": 0.512,
-   "risco_pct": 9.46,
-   "retorno_pct": 9.49,
-   "rr_ativo": 1.0,
-   "mercado": "eua",
-   "tier": "tier3",
-   "preliminar": false,
-   "iv_percentil": 0.512,
-   "iv_fonte": "aproximação pela volatilidade realizada",
-   "veiculo": "fora"
-  }
- ]
+ "sinais": []
 }
