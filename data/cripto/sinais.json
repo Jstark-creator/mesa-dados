@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-22T06:51+00:00",
- "candle": "2026-12-20",
+ "gerado_em": "2026-12-23T06:15+00:00",
+ "candle": "2026-12-21",
  "regras": "playbooks/cripto.md v1",
  "e1": [
   {
@@ -13,9 +13,9 @@
     "entrada": 86604.375,
     "preco_saida": 81646.83808889533
    },
-   "preco": 46406.33,
-   "mm200": 68809.97,
-   "funding_pct_8h": 0.0028
+   "preco": 44984.32,
+   "mm200": 68715.88,
+   "funding_pct_8h": 0.01
   },
   {
    "ativo": "BTC",
@@ -24,18 +24,18 @@
    "entrada_data": "2026-11-13",
    "entrada": 71342.96875,
    "stop": 75881.89597626538,
-   "fechamento": 46406.328125,
-   "nivel_saida": 50432.03515625,
-   "resultado_R": 5.49,
+   "fechamento": 44984.3203125,
+   "nivel_saida": 48661.09765625,
+   "resultado_R": 5.81,
    "ultima_saida": {
     "saida": "2026-06-15",
     "motivo": "canal",
     "entrada": 75488.3125,
     "preco_saida": 65711.109375
    },
-   "preco": 46406.33,
-   "mm200": 68809.97,
-   "funding_pct_8h": 0.0028
+   "preco": 44984.32,
+   "mm200": 68715.88,
+   "funding_pct_8h": 0.01
   },
   {
    "ativo": "ETH",
@@ -47,9 +47,9 @@
     "entrada": 2251.444091796875,
     "preco_saida": 2249.498291015625
    },
-   "preco": 1540.16,
-   "mm200": 2038.2,
-   "funding_pct_8h": 0.0054
+   "preco": 1485.67,
+   "mm200": 2036.78,
+   "funding_pct_8h": 0.0043
   },
   {
    "ativo": "ETH",
@@ -61,8 +61,8 @@
     "entrada": 2120.980224609375,
     "preco_saida": 1563.358154296875
    },
-   "preco": 1540.16,
-   "mm200": 2038.2
+   "preco": 1485.67,
+   "mm200": 2036.78
   }
  ],
  "e2": {
@@ -72,20 +72,20 @@
   "nota": "Carteira do sistema: 0/3 vagas ocupadas. As vagas REAIS vêm do Journal: o agente usa as posições reais; dentro_do_limite considera só a carteira do sistema."
  },
  "acumulo_btc": {
-  "mayer": 0.67,
+  "mayer": 0.65,
   "multiplicador_aporte": 3,
-  "fear_greed": 12,
+  "fear_greed": 10,
   "regra": "<0,8 → 3x · 0,8–1,0 → 2x · 1,0–1,5 → 1x · 1,5–2,4 → 0,5x · >2,4 → pausa (sobra vai pra reserva)"
  },
  "acumulo": {
   "BTC": {
-   "mayer": 0.67,
+   "mayer": 0.65,
    "multiplicador_aporte": 3,
-   "fear_greed": 12,
+   "fear_greed": 10,
    "regra": "<0,8 → 3x · 0,8–1,0 → 2x · 1,0–1,5 → 1x · 1,5–2,4 → 0,5x · >2,4 → pausa (sobra vai pra reserva)"
   },
   "ETH": {
-   "mayer": 0.76,
+   "mayer": 0.73,
    "multiplicador_aporte": 3
   }
  },
