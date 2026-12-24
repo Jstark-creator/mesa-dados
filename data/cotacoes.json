@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T18:30:09+00:00",
+ "gerado_em": "2026-12-24T22:47:28+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,8 +267,8 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-24",
-   "preco": 48860.8516,
-   "var_dia_pct": 3.96,
+   "preco": 48852.2109,
+   "var_dia_pct": 3.94,
    "max_dia": 49840.7656,
    "min_dia": 46905.8398
   },
@@ -276,8 +276,8 @@
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-24",
-   "preco": 1555.9,
-   "var_dia_pct": 2.09,
+   "preco": 1552.49,
+   "var_dia_pct": 1.86,
    "max_dia": 1598.8585,
    "min_dia": 1520.5728
   },
@@ -303,8 +303,8 @@
    "ticker": "ACHR",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 2.975,
-   "var_dia_pct": 1.54,
+   "preco": 2.99,
+   "var_dia_pct": 2.05,
    "max_dia": 3.0,
    "min_dia": 2.89
   },
@@ -348,8 +348,8 @@
    "ticker": "APO",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 116.67,
-   "var_dia_pct": 0.86,
+   "preco": 116.71,
+   "var_dia_pct": 0.9,
    "max_dia": 117.255,
    "min_dia": 115.74
   },
@@ -366,8 +366,8 @@
    "ticker": "AXP",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 306.5358,
-   "var_dia_pct": 1.32,
+   "preco": 306.66,
+   "var_dia_pct": 1.36,
    "max_dia": 307.12,
    "min_dia": 302.55
   },
@@ -375,35 +375,35 @@
    "ticker": "BBAI",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 1.64,
-   "var_dia_pct": 1.86,
+   "preco": 1.65,
+   "var_dia_pct": 2.48,
    "max_dia": 1.68,
-   "min_dia": 1.61
+   "min_dia": 1.615
   },
   {
    "ticker": "BSX",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 47.11,
-   "var_dia_pct": 1.25,
-   "max_dia": 47.135,
+   "preco": 47.05,
+   "var_dia_pct": 1.12,
+   "max_dia": 47.11,
    "min_dia": 46.55
   },
   {
    "ticker": "BX",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 115.64,
-   "var_dia_pct": 1.85,
+   "preco": 115.67,
+   "var_dia_pct": 1.88,
    "max_dia": 115.97,
-   "min_dia": 113.7095
+   "min_dia": 113.81
   },
   {
    "ticker": "C",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 112.115,
-   "var_dia_pct": 0.57,
+   "preco": 112.22,
+   "var_dia_pct": 0.66,
    "max_dia": 112.46,
    "min_dia": 111.745
   },
@@ -411,8 +411,8 @@
    "ticker": "CAT",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 589.2182,
-   "var_dia_pct": 0.48,
+   "preco": 588.78,
+   "var_dia_pct": 0.41,
    "max_dia": 591.4472,
    "min_dia": 584.4
   },
@@ -429,8 +429,8 @@
    "ticker": "CLF",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 13.635,
-   "var_dia_pct": 1.07,
+   "preco": 13.65,
+   "var_dia_pct": 1.19,
    "max_dia": 13.68,
    "min_dia": 13.38
   },
@@ -438,18 +438,18 @@
    "ticker": "CMG",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 37.305,
-   "var_dia_pct": 0.72,
+   "preco": 37.17,
+   "var_dia_pct": 0.35,
    "max_dia": 37.6,
-   "min_dia": 37.0
+   "min_dia": 37.02
   },
   {
    "ticker": "COHR",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 257.885,
-   "var_dia_pct": -1.47,
-   "max_dia": 262.27,
+   "preco": 257.4,
+   "var_dia_pct": -1.65,
+   "max_dia": 262.26,
    "min_dia": 254.0601
   },
   {
@@ -474,17 +474,17 @@
    "ticker": "CVNA",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 80.97,
-   "var_dia_pct": -0.64,
+   "preco": 80.65,
+   "var_dia_pct": -1.03,
    "max_dia": 82.0,
-   "min_dia": 80.59
+   "min_dia": 80.6
   },
   {
    "ticker": "DAL",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 84.37,
-   "var_dia_pct": 0.92,
+   "preco": 84.25,
+   "var_dia_pct": 0.78,
    "max_dia": 84.805,
    "min_dia": 83.5
   },
@@ -492,8 +492,8 @@
    "ticker": "DELL",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 368.95,
-   "var_dia_pct": 2.27,
+   "preco": 369.71,
+   "var_dia_pct": 2.48,
    "max_dia": 373.18,
    "min_dia": 358.0
   },
@@ -519,8 +519,8 @@
    "ticker": "F",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 12.78,
-   "var_dia_pct": 1.51,
+   "preco": 12.75,
+   "var_dia_pct": 1.27,
    "max_dia": 12.83,
    "min_dia": 12.56
   },
@@ -537,10 +537,10 @@
    "ticker": "GLD",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 332.6,
-   "var_dia_pct": 0.39,
+   "preco": 332.44,
+   "var_dia_pct": 0.34,
    "max_dia": 334.105,
-   "min_dia": 332.05
+   "min_dia": 332.19
   },
   {
    "ticker": "GOOGL",
@@ -555,17 +555,17 @@
    "ticker": "HAL",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 31.075,
-   "var_dia_pct": 1.85,
+   "preco": 31.01,
+   "var_dia_pct": 1.64,
    "max_dia": 31.1,
-   "min_dia": 30.445
+   "min_dia": 30.48
   },
   {
    "ticker": "HD",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 332.59,
-   "var_dia_pct": 0.36,
+   "preco": 332.4,
+   "var_dia_pct": 0.3,
    "max_dia": 333.23,
    "min_dia": 330.63
   },
@@ -573,8 +573,8 @@
    "ticker": "HIMS",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 13.2643,
-   "var_dia_pct": -0.79,
+   "preco": 13.26,
+   "var_dia_pct": -0.82,
    "max_dia": 13.51,
    "min_dia": 13.195
   },
@@ -609,8 +609,8 @@
    "ticker": "JNJ",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 257.6,
-   "var_dia_pct": 0.56,
+   "preco": 257.76,
+   "var_dia_pct": 0.62,
    "max_dia": 257.89,
    "min_dia": 256.2357
   },
@@ -627,8 +627,8 @@
    "ticker": "KHC",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 24.545,
-   "var_dia_pct": 2.7,
+   "preco": 24.57,
+   "var_dia_pct": 2.8,
    "max_dia": 24.61,
    "min_dia": 23.91
   },
@@ -645,17 +645,17 @@
    "ticker": "KWEB",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 22.565,
-   "var_dia_pct": 0.65,
+   "preco": 22.57,
+   "var_dia_pct": 0.67,
    "max_dia": 22.67,
-   "min_dia": 22.515
+   "min_dia": 22.52
   },
   {
    "ticker": "LQD",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 103.05,
-   "var_dia_pct": 0.02,
+   "preco": 103.04,
+   "var_dia_pct": 0.01,
    "max_dia": 103.15,
    "min_dia": 102.9927
   },
@@ -681,10 +681,10 @@
    "ticker": "LUV",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 43.7701,
-   "var_dia_pct": 1.77,
+   "preco": 43.65,
+   "var_dia_pct": 1.49,
    "max_dia": 43.94,
-   "min_dia": 42.98
+   "min_dia": 43.055
   },
   {
    "ticker": "MARA",
@@ -699,8 +699,8 @@
    "ticker": "MCD",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 286.66,
-   "var_dia_pct": 0.64,
+   "preco": 287.03,
+   "var_dia_pct": 0.77,
    "max_dia": 287.45,
    "min_dia": 284.795
   },
@@ -726,8 +726,8 @@
    "ticker": "NCLH",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 18.485,
-   "var_dia_pct": 0.03,
+   "preco": 18.45,
+   "var_dia_pct": -0.16,
    "max_dia": 18.79,
    "min_dia": 18.4
   },
@@ -735,8 +735,8 @@
    "ticker": "NIO",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 2.6501,
-   "var_dia_pct": 0.76,
+   "preco": 2.66,
+   "var_dia_pct": 1.14,
    "max_dia": 2.66,
    "min_dia": 2.6
   },
@@ -744,8 +744,8 @@
    "ticker": "NKE",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 33.325,
-   "var_dia_pct": 0.95,
+   "preco": 33.29,
+   "var_dia_pct": 0.85,
    "max_dia": 33.415,
    "min_dia": 32.894
   },
@@ -762,17 +762,17 @@
    "ticker": "NVO",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 39.665,
-   "var_dia_pct": 0.98,
+   "preco": 39.61,
+   "var_dia_pct": 0.84,
    "max_dia": 39.735,
-   "min_dia": 39.24
+   "min_dia": 39.29
   },
   {
    "ticker": "OKLO",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 20.86,
-   "var_dia_pct": 1.86,
+   "preco": 20.72,
+   "var_dia_pct": 1.17,
    "max_dia": 21.2,
    "min_dia": 20.09
   },
@@ -789,17 +789,17 @@
    "ticker": "PBR",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 16.435,
-   "var_dia_pct": 0.52,
+   "preco": 16.38,
+   "var_dia_pct": 0.18,
    "max_dia": 16.45,
-   "min_dia": 16.25
+   "min_dia": 16.32
   },
   {
    "ticker": "PM",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 184.2,
-   "var_dia_pct": 0.18,
+   "preco": 184.37,
+   "var_dia_pct": 0.27,
    "max_dia": 184.55,
    "min_dia": 182.155
   },
@@ -861,9 +861,9 @@
    "ticker": "TSM",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 348.84,
-   "var_dia_pct": -0.29,
-   "max_dia": 352.81,
+   "preco": 348.11,
+   "var_dia_pct": -0.5,
+   "max_dia": 352.8093,
    "min_dia": 346.88
   },
   {
@@ -879,7 +879,7 @@
    "ticker": "UNG",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 10.1291,
+   "preco": 10.13,
    "var_dia_pct": -2.13,
    "max_dia": 10.175,
    "min_dia": 9.93
@@ -888,8 +888,8 @@
    "ticker": "VRT",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 186.09,
-   "var_dia_pct": -0.47,
+   "preco": 185.55,
+   "var_dia_pct": -0.76,
    "max_dia": 187.359,
    "min_dia": 184.6201
   },
@@ -897,8 +897,8 @@
    "ticker": "WMB",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 74.86,
-   "var_dia_pct": 1.4,
+   "preco": 74.81,
+   "var_dia_pct": 1.33,
    "max_dia": 74.9,
    "min_dia": 73.6
   },
@@ -906,17 +906,17 @@
    "ticker": "XOP",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 165.38,
-   "var_dia_pct": 1.09,
+   "preco": 164.92,
+   "var_dia_pct": 0.81,
    "max_dia": 165.63,
-   "min_dia": 163.0
+   "min_dia": 163.45
   },
   {
    "ticker": "XYZ",
    "mercado": "eua",
    "data": "2026-12-24",
-   "preco": 74.23,
-   "var_dia_pct": 0.47,
+   "preco": 74.35,
+   "var_dia_pct": 0.64,
    "max_dia": 74.99,
    "min_dia": 73.8
   },
@@ -933,8 +933,8 @@
    "ticker": "DXY",
    "mercado": "mercado",
    "data": "2026-12-24",
-   "preco": 106.041,
-   "var_dia_pct": -0.31,
+   "preco": 106.064,
+   "var_dia_pct": -0.29,
    "max_dia": 106.356,
    "min_dia": 105.974
   },
@@ -969,8 +969,8 @@
    "ticker": "Ouro",
    "mercado": "mercado",
    "data": "2026-12-24",
-   "preco": 3648.3999,
-   "var_dia_pct": 0.82,
+   "preco": 3646.7,
+   "var_dia_pct": 0.78,
    "max_dia": 3677.6001,
    "min_dia": 3621.3999
   },
@@ -978,8 +978,8 @@
    "ticker": "Petróleo WTI",
    "mercado": "mercado",
    "data": "2026-12-24",
-   "preco": 80.51,
-   "var_dia_pct": -0.96,
+   "preco": 80.93,
+   "var_dia_pct": -0.44,
    "max_dia": 81.43,
    "min_dia": 80.24
   },
@@ -1014,8 +1014,8 @@
    "ticker": "USD/BRL",
    "mercado": "mercado",
    "data": "2026-12-24",
-   "preco": 5.6474,
-   "var_dia_pct": -0.19,
+   "preco": 5.642,
+   "var_dia_pct": -0.29,
    "max_dia": 5.656,
    "min_dia": 5.6291
   },
