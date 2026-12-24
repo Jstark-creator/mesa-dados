@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T22:47:28+00:00",
+ "gerado_em": "2026-12-24T23:12:52+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,8 +267,8 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-24",
-   "preco": 48852.2109,
-   "var_dia_pct": 3.94,
+   "preco": 49129.5898,
+   "var_dia_pct": 4.53,
    "max_dia": 49840.7656,
    "min_dia": 46905.8398
   },
@@ -276,8 +276,8 @@
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-24",
-   "preco": 1552.49,
-   "var_dia_pct": 1.86,
+   "preco": 1559.77,
+   "var_dia_pct": 2.34,
    "max_dia": 1598.8585,
    "min_dia": 1520.5728
   },
@@ -604,15 +604,6 @@
    "var_dia_pct": 0.9,
    "max_dia": 83.0,
    "min_dia": 81.93
-  },
-  {
-   "ticker": "JNJ",
-   "mercado": "eua",
-   "data": "2026-12-24",
-   "preco": 257.76,
-   "var_dia_pct": 0.62,
-   "max_dia": 257.89,
-   "min_dia": 256.2357
   },
   {
    "ticker": "KEEL",
@@ -1016,8 +1007,8 @@
    "data": "2026-12-24",
    "preco": 5.642,
    "var_dia_pct": -0.29,
-   "max_dia": 5.656,
-   "min_dia": 5.6291
+   "max_dia": 5.642,
+   "min_dia": 5.642
   },
   {
    "ticker": "VIX",
