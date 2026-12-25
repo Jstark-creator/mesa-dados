@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T19:46:06+00:00",
+ "gerado_em": "2026-12-25T23:22:13+00:00",
  "obs": "preços do Yahoo Finance via yfinance, com atraso de até ~15 minutos",
  "itens": [
   {
@@ -267,8 +267,8 @@
    "ticker": "BTC",
    "mercado": "cripto",
    "data": "2026-12-25",
-   "preco": 49415.8984,
-   "var_dia_pct": 0.46,
+   "preco": 49866.6094,
+   "var_dia_pct": 1.38,
    "max_dia": 50582.8398,
    "min_dia": 49099.4258
   },
@@ -276,8 +276,8 @@
    "ticker": "ETH",
    "mercado": "cripto",
    "data": "2026-12-25",
-   "preco": 1574.83,
-   "var_dia_pct": 0.95,
+   "preco": 1589.09,
+   "var_dia_pct": 1.87,
    "max_dia": 1621.7766,
    "min_dia": 1555.7148
   },
@@ -343,15 +343,6 @@
    "var_dia_pct": 0.35,
    "max_dia": 275.6,
    "min_dia": 273.15
-  },
-  {
-   "ticker": "APO",
-   "mercado": "eua",
-   "data": "2026-12-24",
-   "preco": 116.71,
-   "var_dia_pct": 0.9,
-   "max_dia": 117.26,
-   "min_dia": 115.74
   },
   {
    "ticker": "APP",
@@ -750,6 +741,15 @@
    "min_dia": 32.89
   },
   {
+   "ticker": "NVDA",
+   "mercado": "eua",
+   "data": "2026-12-24",
+   "preco": 141.83,
+   "var_dia_pct": 0.72,
+   "max_dia": 143.57,
+   "min_dia": 139.88
+  },
+  {
    "ticker": "NVO",
    "mercado": "eua",
    "data": "2026-12-24",
@@ -1005,8 +1005,8 @@
    "ticker": "USD/BRL",
    "mercado": "mercado",
    "data": "2026-12-25",
-   "preco": 5.6474,
-   "var_dia_pct": 0.04,
+   "preco": 5.6436,
+   "var_dia_pct": -0.03,
    "max_dia": 5.6487,
    "min_dia": 5.642
   },
