@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T02:34:43+00:00",
+ "gerado_em": "2026-12-26T02:21:09+00:00",
  "itens": [
   {
    "nome": "S&P 500",
@@ -12,7 +12,7 @@
    "nome": "Nasdaq 100",
    "simbolo": "^NDX",
    "data": "2026-12-24",
-   "ultimo": 28003.5117,
+   "ultimo": 28003.5098,
    "var_dia_pct": 0.5
   },
   {
@@ -26,7 +26,7 @@
    "nome": "Russell 2000",
    "simbolo": "^RUT",
    "data": "2026-12-24",
-   "ultimo": 2701.3967,
+   "ultimo": 2701.3999,
    "var_dia_pct": 0.47
   },
   {
@@ -47,15 +47,15 @@
    "nome": "DXY",
    "simbolo": "DX-Y.NYB",
    "data": "2026-12-24",
-   "ultimo": 106.064,
+   "ultimo": 106.06,
    "var_dia_pct": -0.29
   },
   {
    "nome": "USD/BRL",
    "simbolo": "BRL=X",
-   "data": "2026-12-25",
-   "ultimo": 5.642,
-   "var_dia_pct": -0.06
+   "data": "2026-12-24",
+   "ultimo": 5.6452,
+   "var_dia_pct": -0.23
   },
   {
    "nome": "Treasury 10 anos",
